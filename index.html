@@ -8,55 +8,73 @@
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23ef4444'/></svg>" type="image/svg+xml">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #0b0f19;
+            background-color: #070a12;
+            background-image: 
+                radial-gradient(at 50% 0%, rgba(239, 68, 68, 0.14) 0px, transparent 55%),
+                radial-gradient(at 85% 85%, rgba(59, 130, 246, 0.10) 0px, transparent 50%);
             color: #ffffff;
         }
         .glass-panel {
-            background: rgba(18, 24, 38, 0.85);
-            backdrop-filter: blur(12px);
+            background: rgba(15, 21, 34, 0.78);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
             border: 1px solid rgba(255, 255, 255, 0.08);
         }
-        .glow-effect {
-            box-shadow: 0 0 25px rgba(239, 68, 68, 0.15);
+        .hero-card {
+            background: linear-gradient(180deg, rgba(20, 27, 45, 0.92) 0%, rgba(11, 15, 25, 0.96) 100%);
+            box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7), 0 0 40px rgba(239, 68, 68, 0.12);
         }
     </style>
 </head>
-<body class="min-h-screen flex flex-col justify-between">
+<body class="min-h-screen flex flex-col justify-between selection:bg-red-500/30 selection:text-white">
 
     <!-- Header Navigation -->
-    <header class="glass-panel sticky top-0 z-50 px-6 py-4 border-b border-gray-800">
-        <div class="max-w-7xl mx-auto flex items-center justify-between">
-            <div class="flex items-center space-x-4">
-                <img src="https://i.ibb.co/ZjbBXcp/Gemini-Generated-Image-2232a48f169b06a9-1.png" alt="Live Event Arena 3 Logo" class="h-10 object-contain">
-                <div class="hidden sm:block border-l border-gray-700 pl-4">
-                    <span class="text-xs text-blue-400 font-bold tracking-widest block uppercase">Sports Hub Official Live Event Arena 3</span>
-                    <span class="text-xs text-gray-400">by Sports Hub Official</span>
+    <header class="glass-panel sticky top-0 z-50 px-6 py-4 border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+            <div class="flex items-center space-x-5">
+                <img src="https://i.ibb.co/ZjbBXcp/Gemini-Generated-Image-2232a48f169b06a9-1.png" alt="Sports Hub Official Live Event Arena 3 Logo" class="h-14 sm:h-16 w-auto object-contain rounded-lg">
+                <div class="hidden md:block border-l border-white/15 pl-5">
+                    <span class="text-sm text-blue-400 font-extrabold tracking-wider block uppercase">Sports Hub Official Live Event Arena 3</span>
+                    <span class="text-xs text-gray-400 font-medium tracking-wide">Official Broadcast Network by Sports Hub Official</span>
                 </div>
             </div>
             
-            <div class="flex items-center">
-                <span class="bg-gray-500/10 text-gray-400 border border-gray-500/30 text-xs font-bold px-3 py-1 rounded-full flex items-center gap-2">
-                    <span class="w-2 h-2 bg-gray-500 rounded-full"></span> CLOSED
+            <div class="flex items-center shrink-0">
+                <span class="bg-red-500/10 text-red-400 border border-red-500/25 text-xs font-bold tracking-wider px-4 py-2 rounded-full flex items-center gap-2 uppercase shadow-inner">
+                    <span class="w-2 h-2 bg-red-500 rounded-full"></span> Closed
                 </span>
             </div>
         </div>
     </header>
 
     <!-- Main Content Container -->
-    <main class="max-w-7xl mx-auto px-4 py-8 w-full flex-grow flex flex-col items-center justify-center">
+    <main class="max-w-7xl mx-auto px-4 py-12 w-full flex-grow flex flex-col items-center justify-center">
         <div class="max-w-2xl w-full text-center">
-            <div class="glass-panel rounded-2xl p-8 md:p-12 glow-effect border border-red-500/20 flex flex-col items-center justify-center">
-                <div class="w-16 h-16 bg-red-500/10 border border-red-500/30 rounded-full flex items-center justify-center mb-6 text-red-400 text-2xl">
-                    <i class="fas fa-lock"></i>
+            <div class="hero-card rounded-3xl p-8 sm:p-12 border border-white/10 flex flex-col items-center justify-center relative overflow-hidden">
+                <!-- Top Accent Line -->
+                <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-transparent via-red-500 to-transparent opacity-80"></div>
+
+                <!-- Large Showcase Logo -->
+                <div class="w-full flex justify-center mb-8">
+                    <div class="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-white/10 shadow-2xl">
+                        <img src="https://i.ibb.co/ZjbBXcp/Gemini-Generated-Image-2232a48f169b06a9-1.png" alt="Live Event Arena 3" class="h-28 sm:h-36 w-auto object-contain mx-auto">
+                    </div>
                 </div>
-                <h1 class="text-2xl md:text-3xl font-extrabold text-white mb-4">This website is closed</h1>
-                <p class="text-gray-400 text-sm md:text-base leading-relaxed mb-8">
-                    Please wait for other live events on Whatsapp & the official Sports Hub Dashboard
+
+                <!-- Badge -->
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-500/10 border border-red-500/25 text-red-400 text-xs font-bold uppercase tracking-widest mb-5">
+                    <i class="fas fa-lock text-[11px]"></i> Arena Offline
+                </div>
+
+                <h1 class="text-3xl sm:text-4xl font-black tracking-tight text-white mb-4">This website is closed</h1>
+                <p class="text-gray-400 text-sm sm:text-base leading-relaxed max-w-md mx-auto mb-9">
+                    Please wait for other live events on WhatsApp &amp; the official Sports Hub Dashboard.
                 </p>
-                <a href="https://sports-hub-official-dashboard.vercel.app/" class="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-semibold text-sm px-6 py-3 rounded-xl transition duration-200 shadow-lg shadow-red-600/20">
+
+                <a href="https://sports-hub-official-dashboard.vercel.app/" class="group inline-flex items-center gap-2.5 bg-gradient-to-r from-red-600 to-red-500 hover:from-red-500 hover:to-red-400 text-white font-bold text-sm px-8 py-3.5 rounded-xl transition-all duration-200 shadow-lg shadow-red-600/25 hover:shadow-red-500/40 hover:-translate-y-0.5">
                     <i class="fas fa-house"></i> Back to main menu
                 </a>
             </div>
@@ -64,8 +82,8 @@
     </main>
 
     <!-- Footer -->
-    <footer class="glass-panel border-t border-gray-800 py-6 text-center text-xs text-gray-500">
-        <p>&copy; 2027 Sports Hub Official Live Event Arena 3 | Sports Hub Official. All Rights Reserved.</p>
+    <footer class="glass-panel border-t border-white/10 py-6 px-4 text-center text-xs text-gray-500">
+        <p class="font-medium">&copy; 2027 Sports Hub Official Live Event Arena 3 | Sports Hub Official. All Rights Reserved.</p>
     </footer>
 
 </body>
